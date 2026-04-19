@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dilraj Bista | Portfolio</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+   <!--Animation ko lagi-->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="mesh-bg"></div>
+
+    <nav>
+        <div class="logo">DILRAJ<span>BISTA</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content" data-aos="zoom-out-up">
+            <h1>Future <span class="highlight">Developer</span></h1>
+            <p class="subtitle">IT Professional | Inner Engineering | Aura Farmer</p>
+
+            <div class="clock-wrapper">
+                <div class="glass-card clock">
+                    <span class="label"><i class="fas fa-location-dot"></i> NEPAL</span>
+                    <div id="nepal-time" class="time">00:00:00</div>
+                </div>
+                <div class="glass-card clock">
+                    <span class="label"><i class="fas fa-globe"></i> LOCAL</span>
+                    <div id="user-time" class="time">00:00:00</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="container" data-aos="fade-up">
+        <div class="glass-card about-content">
+            <h2 class="section-title">About Me</h2>
+            <p>
+                I am a dedicated IT student currently pursuing my <strong>BSCS at King's College</strong>,
+                affiliated with <strong>Westcliff University</strong>. I specialize in building scalable
+                web applications and exploring modern software architectures to solve complex problems.
+            </p>
+        </div>
+    </section>
+
+    <section id="resume" class="container">
+        <h2 class="section-title" data-aos="fade-right">Professional Resume</h2>
+
+        <div class="resume-container glass-card" data-aos="zoom-in">
+            <div class="resume-header">
+                <div class="header-main">
+                    <h1>Dilraj Bista</h1>
+                    <p class="role">Computer Science Student & Developer</p>
+                </div>
+                <div class="header-contact">
+                    <span><i class="fas fa-envelope"></i> bista.dilraj@gmail.com</span>
+                    <span><i class="fas fa-phone"></i> 984002787</span>
+                    <span><i class="fas fa-location-dot"></i> lalitapur, Nepal</span>
+                </div>
+            </div>
+
+            <div class="resume-body">
+                <aside class="resume-sidebar">
+                    <h3>Skills</h3>
+                    <div class="skill-item">
+                        <span>HTML / CSS</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>JavaScript</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>C </span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span> C++</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>SQL / MongoDB</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </aside>
+
+                <main class="resume-main">
+                    <h3>Education</h3>
+                    <div class="edu-item">
+                        <div class="edu-header">
+                            <h4>Bachelor of Computer Science</h4>
+                            <span class="date">2024 — Present</span>
+                        </div>
+                        <p class="inst">King's College · Kathmandu, Nepal</p>
+                        <p class="desc">Affiliated with Westcliff University. Specializing in Software Engineering.</p>
+                    </div>
+
+                    <div class="edu-item">
+                        <div class="edu-header">
+                            <h4>Higher Secondary +2, Science</h4>
+                            <span class="date">2022 — 2023</span>
+                        </div>
+                        <p class="inst">Caribbean College · Lalitpur, Nepal</p>
+                        <p class="desc">Focused on Physical Sciences and Mathematics.</p>
+                    </div>
+
+                    <div class="edu-item">
+                        <div class="edu-header">
+                            <h4>Secondary School (SEE)</h4>
+                            <span class="date">Completed</span>
+                        </div>
+                        <p class="inst">Suryodaya Sai Secondary School</p>
+                        <p class="desc">Primary and secondary education with academic excellence.</p>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <div class="contact-grid" data-aos="fade-up">
+            <div class="contact-text">
+                <h2 class="section-title">Let's Talk</h2>
+                <p><i class="fas fa-phone"></i> +977 984002787</p>
+                <p><i class="fas fa-envelope"></i> bista.dilraj@gmail.com</p>
+            </div>
+            <form id="contact-form" class="glass-card">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn-main">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Dilraj Bista. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
